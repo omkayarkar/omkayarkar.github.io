@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Stock Market Viewer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  
+</head>
+<body>
+
+  <header>
+    <h1>Indian Share Price Viewer</h1>
+    <p>Live NSE Stock Charts (Educational Use)</p>
+  </header>
+
+  <main>
+    <div class="control">
+      <label for="stock">Select Stock (NSE):</label>
+      <select id="stock" onchange="loadStock()">
+        <option value="NSE:RELIANCE">RELIANCE</option>
+        <option value="NSE:TCS">TCS</option>
+        <option value="NSE:INFY">INFOSYS</option>
+        <option value="NSE:HDFCBANK">HDFC BANK</option>
+        <option value="NSE:ICICIBANK">ICICI BANK</option>
+      </select>
+    </div>
+
+    <div id="chart-container">
+      <iframe
+        id="chart"
+        src="https://s.tradingview.com/widgetembed/?symbol=NSE:RELIANCE&interval=D&theme=dark"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 | College Mini Project | No Trading • View Only</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
